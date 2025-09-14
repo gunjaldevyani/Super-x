@@ -1,0 +1,139 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "firebaseconnect",
+            "request": "launch",
+            "mainClass": "com.configuration.firebaseconnect",
+            "projectName": "project2"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "com.Main",
+            "projectName": "project2"
+        },
+        {
+            "type": "java",
+            "name": "FirebaseSDK",
+            "request": "launch",
+            "mainClass": "com.devyani.controller.FirebaseSDK",
+            "projectName": "project2",
+            "vmArgs": "--module-path \"C:/javafx-sdk-21.0.7/lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "page2",
+            "request": "launch",
+            "mainClass": "com.devyani.Home.page2",
+            "projectName": "project2",
+            "vmArgs": "--module-path \"C:/javafx-sdk-21.0.7/lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "Thankyou",
+            "request": "launch",
+            "mainClass": "com.devyani.Home.Thankyou",
+            "projectName": "project2",
+            "vmArgs": "--module-path \"C:/javafx-sdk-21.0.7/lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "AllPaymentReceipt",
+            "request": "launch",
+            "mainClass": "com.devyani.controller.AllPaymentReceipt",
+            "projectName": "project2",
+            "vmArgs": "--module-path \"C:/javafx-sdk-21.0.7/lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "TransactionHistoryPage",
+            "request": "launch",
+            "mainClass": "com.devyani.Home.TransactionHistoryPage",
+            "projectName": "project2",
+            "vmArgs": "--module-path \"C:/javafx-sdk-21.0.7/lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "WelcomePage",
+            "request": "launch",
+            "mainClass": "com.devyani.Home.WelcomePage",
+            "projectName": "project2"
+        },
+        {
+            "type": "java",
+            "name": "PaymentDashboard",
+            "request": "launch",
+            "mainClass": "com.devyani.Home.PaymentDashboard",
+            "projectName": "project2",
+            "vmArgs": "--module-path \"C:/javafx-sdk-21.0.7/lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "TitlePge",
+            "request": "launch",
+            "mainClass": "com.devyani.Home.Titlepage",
+            "projectName": "project2",
+            "vmArgs": "--module-path \"C:/javafx-sdk-21.0.7/lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "Usepage",
+            "request": "launch",
+            "mainClass": "com.devyani.Home.Usepage",
+            "projectName": "project2",
+            "vmArgs": "--module-path \"C:/javafx-sdk-21.0.7/lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "WelcomePage",
+            "request": "launch",
+            "mainClass": "com.devyani.WelcomePage",
+            "projectName": "project2",
+            "vmArgs": "--module-path \"C:/javafx-sdk-21.0.7/lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "PaymentReminder",
+            "request": "launch",
+            "mainClass": "com.devyani.controller.PaymentReminder",
+            "projectName": "project2",
+            "vmArgs": "--module-path \"C:/javafx-sdk-21.0.7/lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "Dashboard",
+            "request": "launch",
+            "mainClass": "com.devyani.controller.Dashboard",
+            "projectName": "project2",
+            "vmArgs": "--module-path \"C:/javafx-sdk-21.0.7/lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "PaymentReceiptController",
+            "request": "launch",
+            "mainClass": "com.devyani.controller.PaymentReceiptController",
+            "projectName": "project2",
+            "vmArgs": "--module-path \"C:/javafx-sdk-21.0.7/lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "com.devyani.Main",
+            "projectName": "project2",
+            "vmArgs": "--module-path \"C:/javafx-sdk-21.0.7/lib\" --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}
